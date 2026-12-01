@@ -1,4 +1,4 @@
-# EVERY SINGLE ONE WAS MADE BELOW W/[KLECKS](https://github.com/bitbof/klecks)!!! YOLO!
+# EVERY SINGLE ONE BELOW WAS MADE W/[KLECKS](https://github.com/bitbof/klecks)!!! YOLO!
 
 
 # Stripes
