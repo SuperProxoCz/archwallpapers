@@ -119,13 +119,11 @@
 <br>
 <a href="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/dark_stripes_animated.mp4" download><video src="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/dark_stripes_animated.mp4" width="400" controls></video></a>
 
-**[4K Red 3D (Keyflow)](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_Red3D.mp4)**
+**[4K Red 3D (Alightmotion)](https://github.com/SuperProxoCz/archwallpapers/releases/download/aban/4K_Red3D.mp4)**
 <br>
-<a href="https://github.com/SuperProxoCz/archwallpapers/releases/download/aban/4K_Red3D.mp4" download><video src="https://github.com/SuperProxoCz/archwallpapers/releases/download/aban/4K_Red3D.mp4" width="400" controls></video></a>
 
-**[4K CRT (Alightmotion) kinda buggy at the moment](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_CRT.mp4)**
+**[4K CRT (Keyflow) kinda buggy at the moment](https://github.com/SuperProxoCz/archwallpapers/releases/download/aban/4K_CRT.mp4)**
 <br>
-<a href="https://github.com/SuperProxoCz/archwallpapers/releases/download/aban/4K_CRT.mp4" download><video src="https://github.com/SuperProxoCz/archwallpapers/releases/download/aban/4K_CRT.mp4" width="400" controls></video></a>
 
 # MOBILE (vertical) 🟦
 ### only light stripes for now
