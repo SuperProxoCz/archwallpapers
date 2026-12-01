@@ -1,7 +1,7 @@
-# EVERY SINGLE ONE BELOW WAS MADE W/[KLECKS](https://github.com/bitbof/klecks)!!! YOLO!
+# EVERY SINGLE ONE WITH "🟦" WAS MADE W/[KLECKS](https://github.com/bitbof/klecks)!!! YOLO!
 
 
-# Stripes
+# Stripes 🟦
 
 **[Dark Blue Teal](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/dark_blueteal_stripes.png)**
 <br>
@@ -37,7 +37,7 @@
 
 ---
 
-# Gradients
+# Gradients 🟦
 
 **[Blue Orange](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/gradient_blueorange.png)**
 <br>
@@ -53,7 +53,7 @@
 
 ---
 
-# Vapor
+# Vapor 🟦
 
 **[Blue](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/vapor_blue.png)**
 <br>
@@ -73,7 +73,7 @@
 
 ---
 
-# Waves
+# Waves 🟦
 
 **[Blue Pink](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/waves_bluepink.png)**
 <br>
@@ -89,7 +89,7 @@
 
 ---
 
-# special
+# special 🟦
 
 **[3D Arch](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/arch_3D.png)**
 <br>
@@ -105,21 +105,29 @@
 
 ---
 
-# Animated
+# Animated 🟦\*
 
-**[Vapor (Animated)](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/vapor_animated.webm)**
+**[Vapor (Animated) 🟦](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/vapor_animated.webm)**
 <br>
 <a href="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/vapor_animated.webm" download><video src="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/vapor_animated.webm" width="400" controls></video></a>
 
-**[Gradient (Animated)](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/gradient_animated.webm)**
+**[Gradient (Animated) 🟦](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/gradient_animated.webm)**
 <br>
 <a href="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/gradient_animated.webm" download><video src="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/gradient_animated.webm" width="400" controls></video></a>
 
-**[Dark Stripes (Animated)](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/dark_stripes_animated.mp4)**
+**[Dark Stripes (Animated) 🟦](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/dark_stripes_animated.mp4)**
 <br>
 <a href="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/dark_stripes_animated.mp4" download><video src="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/dark_stripes_animated.mp4" width="400" controls></video></a>
 
-# MOBILE (vertical)
+**[4K Red 3D (Keyflow)](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_Red3D.mp4)**
+<br>
+<a href="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_Red3D.mp4" download><video src="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_Red3D.mp4" width="400" controls></video></a>
+
+**[4K CRT (Keyflow) kinda buggy at the moment](https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_CRT.mp4)**
+<br>
+<a href="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_CRT.mp4" download><video src="https://raw.githubusercontent.com/SuperProxoCz/archwallpapers/main/4K_CRT.mp4" width="400" controls></video></a>
+
+# MOBILE (vertical) 🟦
 ### only light stripes for now
 
 <table border="0">
